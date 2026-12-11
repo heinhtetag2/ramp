@@ -1,0 +1,19 @@
+node_modules/
+dist/
+
+# Local reference captures and comparison artifacts
+/_src_main.css
+/assets_src/
+/chunk*.js
+/clone*.png
+/clone_dom.html
+/cmp_clone*/
+/cmp_orig*/
+/css_*.css
+/dev.log
+/orig_*.png
+/orig_dump*.json
+/page_chunk.js
+/ramp_*.html
+/s[0-9][0-9].png
+/shot_*.png
